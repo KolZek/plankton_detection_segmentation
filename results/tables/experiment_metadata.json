@@ -1,0 +1,29 @@
+{
+  "dataset_images": 173,
+  "device": "cuda",
+  "detectors": {
+    "one_stage": {
+      "name": "yolov8n.pt",
+      "conf_threshold": 0.25,
+      "avg_time_orig_s": 0.0429,
+      "avg_time_aug_s": 0.0383
+    },
+    "two_stage": {
+      "name": "fasterrcnn_resnet50_fpn_v2",
+      "conf_threshold": 0.25,
+      "avg_time_orig_s": 0.1918,
+      "avg_time_aug_s": 0.1922
+    }
+  },
+  "segmentation": {
+    "classical": {
+      "name": "OpenCV GrabCut",
+      "iter_count": 5,
+      "max_dim": 800
+    },
+    "modern": {
+      "name": "facebook/sam2.1-hiera-small",
+      "prompt_type": "box"
+    }
+  }
+}

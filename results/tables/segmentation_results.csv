@@ -1,0 +1,6 @@
+file,box_source,num_boxes,grabcut_time_sec,sam2_time_sec,grabcut_area_pct,sam2_area_pct,iou_gc_vs_sam2,sam2_pred_iou
+Sida crystallina.jpg,detector,1,1.5313,0.3099,10.423,10.387,0.9687,0.9812
+20250213135458645.jpg,detector,4,3.232,0.3295,3.902,3.903,0.9452,0.9639
+20250213135737315.jpg,detector,2,1.7808,0.3095,4.251,4.334,0.9405,0.9585
+Simocephalus vetulus.jpg,detector,1,1.5348,0.3566,14.77,14.945,0.9741,0.9739
+0005.jpg,manual,1,6.8458,0.3649,42.383,54.086,0.7775,0.2569

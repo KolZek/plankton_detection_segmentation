@@ -1,0 +1,121 @@
+[
+  {
+    "file": "Sida crystallina.jpg",
+    "box_source": "detector",
+    "num_boxes": 1,
+    "grabcut_time_sec": 1.5313,
+    "sam2_time_sec": 0.3099,
+    "grabcut_area_pct": 10.423,
+    "sam2_area_pct": 10.387,
+    "iou_gc_vs_sam2": 0.9687,
+    "sam2_pred_iou": 0.9812,
+    "boxes": [
+      [
+        769,
+        267,
+        1464,
+        1593
+      ]
+    ]
+  },
+  {
+    "file": "20250213135458645.jpg",
+    "box_source": "detector",
+    "num_boxes": 4,
+    "grabcut_time_sec": 3.232,
+    "sam2_time_sec": 0.3295,
+    "grabcut_area_pct": 3.902,
+    "sam2_area_pct": 3.903,
+    "iou_gc_vs_sam2": 0.9452,
+    "sam2_pred_iou": 0.9639,
+    "boxes": [
+      [
+        153,
+        772,
+        364,
+        1020
+      ],
+      [
+        989,
+        946,
+        1207,
+        1175
+      ],
+      [
+        647,
+        441,
+        869,
+        659
+      ],
+      [
+        778,
+        783,
+        1033,
+        1032
+      ]
+    ]
+  },
+  {
+    "file": "20250213135737315.jpg",
+    "box_source": "detector",
+    "num_boxes": 2,
+    "grabcut_time_sec": 1.7808,
+    "sam2_time_sec": 0.3095,
+    "grabcut_area_pct": 4.251,
+    "sam2_area_pct": 4.334,
+    "iou_gc_vs_sam2": 0.9405,
+    "sam2_pred_iou": 0.9585,
+    "boxes": [
+      [
+        390,
+        1051,
+        758,
+        1386
+      ],
+      [
+        298,
+        352,
+        596,
+        660
+      ]
+    ]
+  },
+  {
+    "file": "Simocephalus vetulus.jpg",
+    "box_source": "detector",
+    "num_boxes": 1,
+    "grabcut_time_sec": 1.5348,
+    "sam2_time_sec": 0.3566,
+    "grabcut_area_pct": 14.77,
+    "sam2_area_pct": 14.945,
+    "iou_gc_vs_sam2": 0.9741,
+    "sam2_pred_iou": 0.9739,
+    "boxes": [
+      [
+        713,
+        643,
+        1940,
+        1660
+      ]
+    ]
+  },
+  {
+    "file": "0005.jpg",
+    "box_source": "manual",
+    "num_boxes": 1,
+    "grabcut_time_sec": 6.8458,
+    "sam2_time_sec": 0.3649,
+    "grabcut_area_pct": 42.383,
+    "sam2_area_pct": 54.086,
+    "iou_gc_vs_sam2": 0.7775,
+    "sam2_pred_iou": 0.2569,
+    "boxes": [
+      [
+        207,
+        155,
+        2384,
+        1788
+      ]
+    ]
+  }
+]
